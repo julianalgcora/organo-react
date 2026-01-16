@@ -1,0 +1,22 @@
+.App >  .rodape {
+    background-color: #6278F7;
+    background-image: url("/public/imagens/fundo.png");
+    background-position: top;
+    background-size: cover;
+    background-blend-mode: color-dodge;
+    max-width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 48px;
+}
+
+.rodape .icones img {
+    height: 35px;
+    padding: 32px;
+}
+
+.rodape .credito {
+    font-size: 20px;
+    color: #fff;
+}
